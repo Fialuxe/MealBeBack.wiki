@@ -1,0 +1,19 @@
+Welcome to the MealBeBack wiki!
+
+Vive Hubをインストールする
+Ultraleapナンタラをインストールする
+このプロジェクトをPCに下ろす
+
+システムにおいては、SteamVR Pluginが機能しないか競合している都合上、足とかラベルをつけて認識させるのでなく、Vive Ultimateのデバイスの名前そのものを指して認識する必要がある
+ここだけ手間
+Window ＞ Analysis ＞ Input Debuggerとかで確認したり、スクリプトをつけて動いていそうなのを検出させたり
+
+現状WaterScene_Alphaが機能するシーン
+
+ArduinoのinoファイルをArduino IDEからArduinoにインストールさせる
+この時表示されてるCOM番号を見ておく COM3とかCOM6とか
+
+WaterScene_Alphaの中のゲームオブジェクトSubSystemの中にあるSerialSystemを開く
+多分アタッチされているスクリプトにCOMなんたらを書くところがあるので、そこに対応するCOM名を書く。二つある場合は、一つしか書けない、、、と戸惑うかもしれないが、同じスクリプトをScriptsフォルダから見つけて、それをアタッチする。つまり、Bridgeみたいな名前なのを二つ付けたオブジェクトを作る。
+
+これらが済んでいれば基本的に動くはず。As of sept 2 2:42
