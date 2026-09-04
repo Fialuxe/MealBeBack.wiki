@@ -2,4 +2,4 @@
 
 Ultimateとオブジェクトの紐づけ方
 
-TrackerChoiceMap.assetから、ultimateと対応するロールを選択する方式に変更になりました。
+TrackerChoiceMap.assetから、ultimateと対応するロールを選択する方式に変更になりました。名前の特定は不要です。
